@@ -1,1 +1,12 @@
-install
+- [setup]()
+- [setup]()
+- [setup]()
+- [setup]()
+- [setup]()
+- [setup]()
+- [setup]()
+- [setup]()
+- [setup]()
+- [setup]()
+- [setup]()
+- [setup]()
